@@ -1,0 +1,21 @@
+TITLE: LMP Pricing Methodology Guide
+CATEGORY: Pricing
+
+LMP = Energy Component + Congestion Component + Loss Component
+
+ENERGY: System marginal cost of next MW ignoring constraints/losses.
+CONGESTION: Cost of transmission congestion at location. Positive = import side.
+LOSS: Marginal cost of real power losses. Varies by electrical distance.
+
+PRICE SPIKES: May indicate generator trips, transmission outages, forecast errors.
+Investigation threshold: LMP > 3x historical average.
+
+ZONES:
+- Zone 1: Upper Midwest (MN, WI, IA)
+- Zone 2: Central Corridor (IL, IN)
+- Zone 3: Northern (MI UP, MT)
+- Zone 4: Southern (AR, MS, LA)
+- Zone 5: Eastern (MI LP, IN)
+- Zone 6: Metro Centers (Chicago, Indianapolis, Detroit)
+- Zone 7: Western Plains (NE, SD, ND)
+- Zone 8: Gulf Region (TX panhandle, LA coast)

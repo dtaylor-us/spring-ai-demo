@@ -1,0 +1,41 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: miso-grid-assistant
+
+grid-assistant:
+  llm:
+    # Options: mock, openai, ollama
+    provider: ${LLM_PROVIDER:mock}
+    # OpenAI settings
+    openai-api-key: ${OPENAI_API_KEY:}
+    openai-model: ${OPENAI_MODEL:gpt-4.1-mini}
+    openai-base-url: https://api.openai.com
+    # Ollama settings
+    ollama-base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+    ollama-model: ${OLLAMA_MODEL:llama3.1}
+    # Common
+    temperature: 0.3
+    max-tokens: 4096
+  rag:
+    top-k: 3
+    similarity-threshold: 0.15
+  services:
+    simulated-latency-ms: 120
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    org.misoenergy.gridassistant: DEBUG
+  pattern:
+    console: "%d{ISO8601} [%thread] [%X{correlationId}] %-5level %logger{36} - %msg%n"

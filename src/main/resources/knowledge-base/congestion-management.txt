@@ -1,0 +1,16 @@
+TITLE: Congestion Management Procedures
+CATEGORY: Congestion
+
+Transmission congestion occurs when flow approaches thermal, voltage, or stability limits.
+
+INDICATORS:
+- Shadow prices > $10/MWh = moderate congestion
+- Shadow prices > $50/MWh = severe congestion
+
+MITIGATION:
+1. ECONOMIC REDISPATCH: Adjust generation around constraint. First response.
+2. TLR: NERC TLR Level 1 (notify) through Level 6 (emergency curtailment).
+3. SWITCHING: Coordinate with TOs to redistribute flow.
+4. EMERGENCY: Out-of-merit dispatch, voltage reductions, load shedding.
+
+MONITORING: Review binding constraints every 5 min. Coordinate with neighbor RTOs.

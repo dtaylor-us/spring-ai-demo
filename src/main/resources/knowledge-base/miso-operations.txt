@@ -1,0 +1,10 @@
+TITLE: MISO Grid Operations Overview
+CATEGORY: Operations
+
+MISO (Midcontinent Independent System Operator) manages the electric grid across 15 U.S. states and Manitoba. Key responsibilities include:
+
+1. REAL-TIME OPERATIONS: 24/7 monitoring via EMS. Operators track generation, transmission, and load balance.
+2. MARKET OPERATIONS: Day-Ahead and Real-Time energy markets using SCED. LMP reflects cost of next MW at each location.
+3. RELIABILITY COORDINATION: NERC compliance, TLR procedures, planned outage coordination.
+4. EMERGENCY PROCEDURES: Max Gen alerts, Conservative Operations, controlled load shedding.
+5. ESCALATION: Operators -> Shift Supervisors -> Operations Directors -> VP Ops -> CEO.

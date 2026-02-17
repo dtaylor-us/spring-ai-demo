@@ -1,0 +1,17 @@
+TITLE: Outage Management Procedures
+CATEGORY: Outages
+
+CLASSIFICATIONS:
+1. PLANNED: Scheduled 7+ days ahead
+2. FORCED: Unplanned equipment failure
+3. EMERGENCY: Safety-critical immediate disconnection
+
+FORCED OUTAGE RESPONSE:
+Step 1: Assess impact via contingency analysis
+Step 2: Find replacement generation or alt transmission paths
+Step 3: Notify TOs and Market Participants
+Step 4: Redispatch if needed
+Step 5: Continuous monitoring until restoration
+Step 6: Document cause, duration, actions
+
+RESTORATION PRIORITIES: Critical infra > Bulk electric > Industrial > Residential
